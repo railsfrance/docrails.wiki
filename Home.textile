@@ -21,7 +21,7 @@ Communicate to the reader what's the current way of doing things. Both explicit 
 
 Explore and document edge cases. What happens if a module is anonymous? What if a collection is empty? What if an argument is nil?
 
-Write the name of Rails components with spaces in between: "Active Record".
+The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in the current docs, and in books, but we checked it with David.
 
 h2. Fonts
 
