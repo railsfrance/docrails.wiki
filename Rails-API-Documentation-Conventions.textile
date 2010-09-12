@@ -206,3 +206,15 @@ If the resulting lines are too wide, say 200 columns or more, we put the comment
   }
 </code>
 </pre>
+
+
+h1. Filenames
+
+As a rule of thumb use filenames relative to the application root:
+<pre>
+<code>
+config/routes.rb            # YES
+routes.rb                   # NO, but see below
+RAILS_ROOT/config/routes.rb # NO
+</code>
+</pre>
