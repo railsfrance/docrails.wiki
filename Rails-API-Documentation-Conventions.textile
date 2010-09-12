@@ -2,7 +2,7 @@ h1. RDoc
 
 As of June 2010 the official documentation is generated with RDoc 2.2.
 
-For help in RDoc you may consult its "online documentation":http://rdoc.rubyforge.org/RDoc.html and Chapter 16 of the Pickaxe.
+For help in RDoc you may consult its "online documentation":http://rdoc.rubyforge.org/RDoc.html and Chapter 16 of the "Pickaxe":http://pragprog.com/titles/ruby3/programming-ruby-1-9.
 
 h1. Wording
 
