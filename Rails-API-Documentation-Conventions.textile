@@ -2,7 +2,7 @@ h1. Wording
 
 Write simple, declarative sentences. Brevity is a plus: Get to the point.
 
-Write in present tense: "Returns a hash that...", rather than "Return a hash that..." or "Will return a hash that...".
+Write in present tense: "Returns a hash that...", rather than "Returned a hash that..." or "Will return a hash that...".
 
 Start comments in upper case, follow regular punctuation rules:
 
