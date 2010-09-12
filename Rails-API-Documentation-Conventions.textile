@@ -31,7 +31,7 @@ h1. Fonts
 
 h2. Fixed-width Fonts
 
-Using a pair of @+@ for fixed-width fonts only works with *words*, that is anything matching @\A\w+\z@:
+Using a pair of @+@ for fixed-width fonts only works with *words*; that is: anything matching @\A\w+\z@:
 
 <pre>
 <code>
