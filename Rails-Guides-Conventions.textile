@@ -48,7 +48,7 @@ Fixed-width font for filenames:
   `20080906120001_add_details_to_products.rb` should define AddDetailsToProducts.
 </pre>
 
-h1. AsciiDoc
+h1. Textile
 
 Guides are written in "Textile":http://www.textism.com/tools/textile/. There's comprehensive documentation "here":http://hobix.com/textile/ and a cheatsheet for markup "here":http://hobix.com/textile/.
 
