@@ -10,20 +10,22 @@ Try to make your examples fit the boxes in the design, wrap comments, long metho
 
 The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in books, but we checked it with David.
 
-h1. Title Cases
+h1. Titles
 
-Use title case for @h2@ and @h3@ titles:
+The title of the very guide uses @h2@. Guide sections @h3@, subsections @h4@, etc.
+
+Capitalize all words except for internal articles, prepositions, conjuctions, and forms of the verb to be:
 
 <pre>
-  h2. Performance Testing Rails Applications
-  h3. Performance Test Cases
+  h5. Middleware Stack is an Array
+  h5. When are Objects Saved?
 </pre>
 
-and regular case for @h4@ and below:
+Use same typography as in regular text:
 
 <pre>
-  h4. Understanding the output
-  h5. Wall time
+  h3. Brief Note About +Test::Unit+
+  h6. The +:content_type+ Option
 </pre>
 
 h1. Fonts
