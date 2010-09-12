@@ -1,4 +1,6 @@
-h1. docrails Conventions
+h1. Conventions
+
+Please check the following pages:
 
 * [[Rails API Documentation Conventions]]
 * [[Rails Guides Conventions]]
