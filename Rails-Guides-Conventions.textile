@@ -49,3 +49,7 @@ Fixed-width font for filenames:
   For example `20080906120000_create_products.rb` should define CreateProducts and
   `20080906120001_add_details_to_products.rb` should define AddDetailsToProducts.
 </pre>
+
+h1. AsciiDoc
+
+Guides are written in "AsciiDoc":http://www.methods.co.nz/asciidoc/. There's comprehensive documentation "here":http://www.methods.co.nz/asciidoc/userguide.html and a cheatsheet for markup "here":http://powerman.name/doc/asciidoc.
