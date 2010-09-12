@@ -12,7 +12,7 @@ The proper name of Rails components has spaces in between: "Active Record". Plea
 
 h1. Titles
 
-The title of the very guide uses @h2@. Guide sections @h3@, subsections @h4@, etc.
+The title of every guide uses @h2@, guide sections use @h3@, subsections @h4@, etc.
 
 Capitalize all words except for internal articles, prepositions, conjuctions, and forms of the verb to be:
 
@@ -30,7 +30,7 @@ Use same typography as in regular text:
 
 h1. Fonts
 
-For the sake of coherence we follow in Rails Guides the same typographic conventions of the API documentation:
+For the sake of coherence, in Rails Guides we follow the same typographic conventions as the API documentation:
 
 Fixed-width font for method names, literals like @nil@, @false@, @true@, @self@, symbols, and method parameters.
 
