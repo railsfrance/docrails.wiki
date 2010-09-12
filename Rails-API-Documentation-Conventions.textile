@@ -47,7 +47,11 @@ But @<tt>@ is needed for anything else, notably symbols, setters, inline snippet
 </code>
 </pre>
 
-Use fixed-width fonts for: method names when they are alone; literals like @nil@, @false@, @true@, @self@; symbols; and method parameters.
+Use fixed-width fonts for:
+* method names when they are alone
+* literals like @nil@, @false@, @true@, @self@
+* symbols
+* method parameters
 
 <pre>
 <code>
