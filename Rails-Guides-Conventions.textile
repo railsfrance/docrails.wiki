@@ -67,7 +67,7 @@ Fixed-width font also for filenames:
 
 h1. Textile
 
-Guides are written in "Textile":http://www.textism.com/tools/textile/. There's comprehensive documentation "here":http://hobix.com/textile/ and a cheatsheet for markup "here":http://hobix.com/textile/.
+Guides are written in "Textile":http://www.textism.com/tools/textile/. There's comprehensive documentation "here":http://redcloth.org/hobix.com/textile/ and a cheatsheet for markup "here":http://redcloth.org/hobix.com/textile/quick.html.
 
 h1. HTML Generation
 
