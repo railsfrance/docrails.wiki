@@ -6,7 +6,7 @@ Write simple, declarative sentences. Brevity is a plus: Get to the point.
 
 Write in present tense: "Returns a hash that...", rather than "Return a hash that..." or "Will return a hash that...".
 
-In list of options use a hyphen between an option and its description (reads better than a colon because options are symbols):
+In lists of options use a hyphen between an option and its description (reads better than a colon because options are symbols):
 
 <pre>
 <code>
