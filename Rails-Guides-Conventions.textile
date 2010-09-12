@@ -73,16 +73,12 @@ h1. HTML Generation
 
 To generate all the guides just cd into the @railties@ directory and execute
 <pre>
-<code>
   # generates the HTML of all guides
   rake generate_guides
-</code>
 </pre>
 
 To process @my_guide.textile@ and nothing else use the @ONLY@ environment variable:
 <pre>
-<code>
   # generates the HTML of "my_guide.textile"
   rake generate_guides ONLY=my_guide
-</code>
 </pre>
