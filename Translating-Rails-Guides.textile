@@ -10,7 +10,7 @@ If you want to launch a translation, you should:
 
 Translation efforts we know about:
 
-* "Spanish":http://github.com/gramos/docrails/tree/master
+* "Spanish":http://wiki.github.com/gramos/docrails
 * "Portuguese/Brazilian":http://github.com/cassiomarques/docrails_pt-br/tree/master
 * "Polish":http://github.com/apohllo/docrails/tree/master
 * "French":http://github.com/josrozen/docrails/tree/master
