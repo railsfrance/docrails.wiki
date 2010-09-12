@@ -46,9 +46,9 @@ Regular font as well for constants and for method names qualified by the class o
 Normally constants would be written using a fixed-width font, but regular font is already used all over the
 docs, so we just follow this convention.
 
-h2. Lists of Options
+h2. Lists
 
-In lists of options use a hyphen between an option and its description (reads better than a colon because normally options are symbols):
+In lists of options, parameters, etc. use a hyphen between the item and its description (reads better than a colon because normally options are symbols):
 
 <pre>
 <code>
