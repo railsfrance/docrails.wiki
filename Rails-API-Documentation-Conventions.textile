@@ -168,6 +168,7 @@ If a line is too long, the comment may be placed on the next line:
 In general, we avoid using any printing methods like @puts@ or @p@.
 
 On the other hand, regular comments do not use an arrow:
+
 <pre>
 <code>
   #   polymorphic_url(record)  # same as comment_url(record)
@@ -177,6 +178,7 @@ On the other hand, regular comments do not use an arrow:
 h1. Dynamically Generated Methods
 
 Methods created with @(module|class)_eval(STRING)@ have a comment by their side with an instance of the generated code. That comment is 2 spaces apart from the template:
+
 <pre>
 <code>
   for severity in Severity.constants
@@ -194,6 +196,7 @@ Methods created with @(module|class)_eval(STRING)@ have a comment by their side 
 </pre>
 
 If the resulting lines are too wide, say 200 columns or more, we put the comment above the call:
+
 <pre>
 <code>
   # def self.find_by_login_and_activated(*args)
@@ -213,6 +216,7 @@ If the resulting lines are too wide, say 200 columns or more, we put the comment
 h1. Filenames
 
 As a rule of thumb use filenames relative to the application root:
+
 <pre>
 <code>
 config/routes.rb            # YES
