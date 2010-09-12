@@ -1,5 +1,3 @@
-h1. %{color:red}This document is work in progress%
-
 h1. Prologue
 
 Each guide should start with motivational text at the top, telling readers what they'll learn. ( Example - "Routing Guide":http://github.com/lifo/docrails/tree/master/railties/doc/guides/source/routing_outside_in.txt )
