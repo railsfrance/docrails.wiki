@@ -4,7 +4,7 @@ h1. Wording
 
 Communicate to the reader what's the current way of doing things. Both explicit and implicitly. Use the recommended idioms in edge (which is the version we are documenting), reorder sections to emphasize favored approaches if needed, etc. The documentation should be a model for best practices and canonical, modern Rails usage.
 
-The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in the current docs, and in books, but we checked it with David.
+The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in books, but we checked it with David.
 
 h1. Fonts
 
