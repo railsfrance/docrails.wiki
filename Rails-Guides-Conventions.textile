@@ -72,12 +72,14 @@ Guides are written in "Textile":http://www.textism.com/tools/textile/. There's c
 h1. HTML Generation
 
 To generate all the guides just cd into the @railties@ directory and execute
+
 <pre>
   # generates the HTML of all guides
   rake generate_guides
 </pre>
 
 To process @my_guide.textile@ and nothing else use the @ONLY@ environment variable:
+
 <pre>
   # generates the HTML of "my_guide.textile"
   rake generate_guides ONLY=my_guide
