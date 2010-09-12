@@ -13,3 +13,4 @@ Translation efforts we know about:
 * "Spanish":http://github.com/gramos/docrails/tree/master
 * "Portuguese/Brazilian":http://github.com/cassiomarques/railsguides-pt_br/tree/master
 * "Polish":http://github.com/apohllo/docrails/tree/master
+* "French":http://github.com/josrozen/docrails/tree/master
