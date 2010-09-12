@@ -30,7 +30,10 @@ When "true" and "false" are English words rather than Ruby keywords use regular 
 
 <pre>
 <code>
-  # If <tt>reload_plugins?</tt> is false, add this to your plugin's <tt>init.rb</tt> ...
+  # If <tt>reload_plugins?</tt> is false, add this to your plugin's <tt>init.rb</tt>
+  # to make it reloadable:
+  #
+  #   Dependencies.load_once_paths.delete lib_path
 </code>
 </pre>
 
