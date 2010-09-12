@@ -170,7 +170,7 @@ If a line is too long, the comment may be placed on the next line:
 </code>
 </pre>
 
-In general we avoid using any printing methods like @puts@ or @p@.
+In general, we avoid using any printing methods like @puts@ or @p@.
 
 On the other hand, regular comments do not use an arrow:
 <pre>
