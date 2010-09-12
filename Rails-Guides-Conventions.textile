@@ -53,3 +53,12 @@ Fixed-width font for filenames:
 h1. AsciiDoc
 
 Guides are written in "AsciiDoc":http://www.methods.co.nz/asciidoc/. There's comprehensive documentation "here":http://www.methods.co.nz/asciidoc/userguide.html and a cheatsheet for markup "here":http://powerman.name/doc/asciidoc.
+
+h1. HTML Generation
+
+Given Python and a recent version of the gem @FooBarWidget-mizuho@, just cd into the _railties_ directory and run
+<pre>
+<code>
+  rake guides
+</code>
+</pre>
