@@ -1,9 +1,5 @@
 h1. docrails Conventions
 
-h2. RDoc Version
-
-As of July 2008 the official documentation is generated with RDoc 2.1.
-
 h2. Wording
 
 Write simple, declarative sentences. Brevity is a plus: Get to the point.
@@ -159,6 +155,8 @@ On the other hand, regular comments do not use an arrow:
 </pre>
 
 h1. RDoc
+
+As of July 2008 the official documentation is generated with RDoc 2.1.
 
 For help in RDoc you may consult its "online documentation":http://rdoc.sourceforge.net/doc/ and Chapter 16 of the Pickaxe.
 
