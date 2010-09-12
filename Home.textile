@@ -17,6 +17,8 @@ Start comments in uper case, follow regular punctuation rules:
 </code>
 </pre>
 
+Communicate to the reader what's the current way of doing things. Both explicit and implicitly. Use the recommended idioms in edge (which is the version we are documenting), reorder sections to emphasize favored approaches if needed, etc. The documentation should be a model for best practices and canonical, modern Rails usage.
+
 Explore and document edge cases. What happens if a module is anonymous? What if a collection is empty? What if an argument is nil?
 
 h2. Fonts
