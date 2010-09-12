@@ -54,7 +54,7 @@ Guides are written in "AsciiDoc":http://www.methods.co.nz/asciidoc/. There's com
 
 h1. HTML Generation
 
-Given Python and a recent version of the gem @FooBarWidget-mizuho@, just cd into the _railties_ directory and run
+Given Python and a recent version of the gem "@FooBarWidget-mizuho@":http://github.com/FooBarWidget/mizuho/tree/master, just cd into the _railties_ directory and run
 <pre>
 <code>
   rake guides
