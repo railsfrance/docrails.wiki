@@ -23,7 +23,7 @@ The proper name of Rails components has spaces in between: "Active Record". Plea
 
 h1. Fonts
 
-Fixed-width font for method names when they are alone, literals like @nil@, @false@, @true@, @self@, and method parameters.
+Fixed-width font for method names when they are alone, literals like @nil@, @false@, @true@, @self@, symbols, and method parameters.
 
 <pre>
 <code>
