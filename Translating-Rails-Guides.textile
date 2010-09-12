@@ -15,3 +15,4 @@ Translation efforts we know about:
 * "Polish":http://github.com/apohllo/docrails/tree/master
 * "French":http://github.com/josrozen/docrails/tree/master
 * "German":http://github.com/TomK32/docrails/tree/de-DE
+* "Japanese":http://github.com/kwatch/docrails/tree/master/railties/guides/source/ja-JP/
