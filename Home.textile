@@ -1,4 +1,4 @@
-h1. doc-rails Conventions
+h1. docrails Conventions
 
 h2. Wording
 
