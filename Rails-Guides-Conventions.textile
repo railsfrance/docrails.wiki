@@ -50,13 +50,22 @@ Fixed-width font for filenames:
 
 h1. AsciiDoc
 
-Guides are written in "AsciiDoc":http://www.methods.co.nz/asciidoc/. There's comprehensive documentation "here":http://www.methods.co.nz/asciidoc/userguide.html and a cheatsheet for markup "here":http://powerman.name/doc/asciidoc.
+Guides are written in "Textile":http://www.textism.com/tools/textile/. There's comprehensive documentation "here":http://hobix.com/textile/ and a cheatsheet for markup "here":http://hobix.com/textile/.
 
 h1. HTML Generation
 
-Given Python and a recent version of the gem "@FooBarWidget-mizuho@":http://github.com/FooBarWidget/mizuho/tree/master, just cd into the _railties_ directory and run
+To generate all the guides just cd into the @railties@ directory and execute
 <pre>
 <code>
+  # generates the HTML of all guides
   rake guides
+</code>
+</pre>
+
+To process @my_guide.textile@ and nothing else use the @ONLY@ environment variable:
+<pre>
+<code>
+  # generates the HTML of "my_guide.textile"
+  rake guides ONLY=my_guide
 </code>
 </pre>
