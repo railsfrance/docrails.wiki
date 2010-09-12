@@ -6,6 +6,17 @@ Write simple, declarative sentences. Brevity is a plus: Get to the point.
 
 Write in present tense: "Returns a hash that...", rather than "Return a hash that..." or "Will return a hash that...".
 
+Start comments in uper case, follow regular punctuation rules:
+
+<pre>
+<code>
+  # Declares an attribute reader backed by an internally-named instance variable.
+  def attr_internal_reader(*attrs)
+    ...
+  end
+</code>
+</pre>
+
 Explore and document edge cases. What happens if a module is anonymous? What if a collection is empty? What if an argument is nil?
 
 h2. Fonts
