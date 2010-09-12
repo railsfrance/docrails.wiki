@@ -48,7 +48,8 @@ But @<tt>@ is needed for anything else, notably symbols, setters, inline snippet
 </pre>
 
 Use fixed-width fonts for:
-* method names when they are alone
+* constants, in particular class and module names
+* method names
 * literals like @nil@, @false@, @true@, @self@
 * symbols
 * method parameters
@@ -89,18 +90,6 @@ When "true" and "false" are English words rather than Ruby keywords use a regula
   #   Dependencies.load_once_paths.delete lib_path
 </code>
 </pre>
-
-Also use a regular font for constants and for method names qualified by the class or module they belong to:
-
-<pre>
-<code>
-  # Returns the classes in the current ObjectSpace where this module has been
-  # mixed in according to Module#included_modules.
-</code>
-</pre>
-
-Normally, constants would be written using a fixed-width font, but a regular font is already used all over the
-docs, so we just follow this convention.
 
 h1. Description Lists
 
