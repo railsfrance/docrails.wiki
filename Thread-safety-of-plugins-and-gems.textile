@@ -93,8 +93,9 @@ Potentially not thread-safe.
 * ActiveMessaging:
 
 Not threadsafe: "this is not thread safe; a13g is not in any way guaranteed to be thread
-safe. It was not written with this in mind." 
-http://groups.google.com/group/activemessaging-discuss/browse_thread/thread/6201dea25873315d
+safe. It was not written with this in mind."
+
+Check out the <a href="http://groups.google.com/group/activemessaging-discuss/browse_thread/thread/6201dea25873315d">post</a>
 
 
 * mislav-will_paginate 2.3.6
