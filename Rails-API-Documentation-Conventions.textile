@@ -27,6 +27,8 @@ Explore and document edge cases. What happens if a module is anonymous? What if 
 
 The proper names of Rails components have a single space in between the words: "Active Record". Please write them like that. There's a lack of unanimity in books, but we checked with David.
 
+Spell names correctly: HTML, MySQL, JavaScript, ERb.
+
 h1. Fonts
 
 h2. Fixed-width Fonts
