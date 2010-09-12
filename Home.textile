@@ -49,7 +49,7 @@ Regular font as well for constants and for method names qualified by the class o
 Normally constants would be written using a fixed-width font, but regular font is already used all over the
 docs, so we just follow this convention.
 
-Fixed-width font for filenames as well:
+Fixed-width font for filenames:
 
 <pre>
 <code>
