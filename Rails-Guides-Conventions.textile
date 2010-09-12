@@ -18,14 +18,15 @@ Fixed-width font for method names when they are alone, literals like @nil@, @fal
 
 <pre>
   Validations such as `validates_uniqueness_of` are one way in which models can
-  enforce data integrity. The `:dependent` option on   associations allows models to
+  enforce data integrity. The `:dependent` option on associations allows models to
   automatically destroy child objects when the parent is destroyed.
 </pre>
 
 When "true" and "false" are English words rather than Ruby keywords use regular font for them:
 
 <pre>
-  If you set the +:accessible+ option to true, then mass assignment is allowed for this association.
+  If you set the +:accessible+ option to true, then mass assignment is allowed
+  for this association.
 </pre>
 
 Regular font as well for constants and for method names qualified by the class or module they belong to.
