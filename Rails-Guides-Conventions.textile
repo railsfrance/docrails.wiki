@@ -6,7 +6,7 @@ h1. Generic Remarks
 
 Communicate to the reader the current way of doing things, both explicitly and implicitly. Use the recommended idioms in edge (which is the version we are documenting), reorder sections to emphasize favored approaches, etc. The documentation should be a model for best practices and canonical, modern Rails usage.
 
-Try to make your examples fit the boxes in the design, wrap comments, long method calls, just shorten stuff, etc. as needed.
+Try to make your examples fit the boxes in the page design--wrap comments and long method calls, shorten code, etc., as needed.
 
 The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in books, but we checked it with David.
 
