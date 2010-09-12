@@ -71,6 +71,8 @@ Guides are written in "Textile":http://www.textism.com/tools/textile/. There's c
 
 h1. HTML Generation
 
+Prerequisites: @erubis@ & @i18n@ gems 
+
 To generate all the guides just cd into the @railties@ directory and execute
 
 <pre>
