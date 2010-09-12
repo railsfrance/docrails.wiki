@@ -214,7 +214,7 @@ As a rule of thumb use filenames relative to the application root:
 <pre>
 <code>
 config/routes.rb            # YES
-routes.rb                   # NO, but see below
+routes.rb                   # NO
 RAILS_ROOT/config/routes.rb # NO
 </code>
 </pre>
