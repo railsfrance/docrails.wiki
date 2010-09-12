@@ -153,7 +153,7 @@ Using a pair of @+@ for fixed-width fonts only works with *words*, that is anyth
 </code>
 </pre>
 
-But use TT elements for anything else, notably symbols, setters, inline snippets, etc: 
+But @<tt>@ is needed for anything else, notably symbols, setters, inline snippets, etc: 
 
 <pre>
 <code>
