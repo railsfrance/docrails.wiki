@@ -64,7 +64,7 @@ h2. Example Code
 Chose meaningful examples that depict and cover the basics and also interesting points or gotchas.
 
 Use two spaces to indent chunks of code. That is two spaces with respect to the left margin, the examples
-themselves should use Rails code conventions.
+themselves should use "Rails code conventions":http://rails.lighthouseapp.com/projects/8994/source-style.
 
 Short docs do not need an explicit "Examples" label to introduce snippets, they just follow paragraphs as in
 
