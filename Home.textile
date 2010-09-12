@@ -4,3 +4,7 @@ Please check the following pages:
 
 * [[Rails API Documentation Conventions]]
 * [[Rails Guides Conventions]]
+
+h1. Other
+
+* [[Translating Rails Guides]]
