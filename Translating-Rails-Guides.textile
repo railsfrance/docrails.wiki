@@ -16,3 +16,4 @@ Translation efforts we know about:
 * "French":http://github.com/josrozen/docrails/tree/master
 * "German":http://github.com/TomK32/docrails/tree/de-DE
 * "Japanese":http://github.com/kwatch/docrails/tree/master/railties/guides/source/ja-JP/
+* "Traditional Chinese":http://github.com/ihower/docrails
