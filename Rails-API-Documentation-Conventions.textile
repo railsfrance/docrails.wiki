@@ -1,6 +1,4 @@
-h1. docrails Conventions
-
-h2. Wording
+h1. Wording
 
 Write simple, declarative sentences. Brevity is a plus: Get to the point.
 
@@ -23,7 +21,7 @@ Explore and document edge cases. What happens if a module is anonymous? What if 
 
 The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in the current docs, and in books, but we checked it with David.
 
-h2. Fonts
+h1. Fonts
 
 Fixed-width font for method names when they are alone, literals like @nil@, @false@, @true@, @self@, and method parameters.
 
@@ -74,7 +72,7 @@ Fixed-width font for filenames:
 </code>
 </pre>
 
-h2. Description Lists
+h1. Description Lists
 
 In lists of options, parameters, etc. use a hyphen between the item and its description (reads better than a colon because normally options are symbols):
 
@@ -87,7 +85,7 @@ In lists of options, parameters, etc. use a hyphen between the item and its desc
 The description starts in upper case and ends with a full stop, it's regular English.
 
 
-h2. Example Code
+h1. Example Code
 
 Choose meaningful examples that depict and cover the basics and also interesting points or gotchas.
 
