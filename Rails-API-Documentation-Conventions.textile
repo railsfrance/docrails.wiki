@@ -23,7 +23,7 @@ The proper names of Rails components have a single space in between the words: "
 
 h1. Fonts
 
-Use fixed-width fonts for: method names when they are alone, literals like @nil@, @false@, @true@, @self@, symbols, and method parameters.
+Use fixed-width fonts for: method names when they are alone; literals like @nil@, @false@, @true@, @self@; symbols; and method parameters.
 
 <pre>
 <code>
