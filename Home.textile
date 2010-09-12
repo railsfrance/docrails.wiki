@@ -141,7 +141,7 @@ On the other hand, regular comments do not use an arrow:
 
 h1. RDoc
 
-For help about RDoc there's "online documentation":http://rdoc.sourceforge.net/doc/, and Chapter 16 of the Pickaxe.
+For help in RDoc you may consult its "online documentation":http://rdoc.sourceforge.net/doc/ and Chapter 16 of the Pickaxe.
 
 h2. Gotchas
 
