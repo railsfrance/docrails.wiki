@@ -2,11 +2,23 @@ h1. Prologue
 
 Each guide should start with motivational text at the top, telling readers what they'll learn. ( Example - "Routing Guide":http://github.com/lifo/docrails/tree/master/railties/doc/guides/source/routing_outside_in.txt )
 
-h1. Wording
+h1. Generic Remarks
 
 Communicate to the reader what's the current way of doing things. Both explicit and implicitly. Use the recommended idioms in edge (which is the version we are documenting), reorder sections to emphasize favored approaches if needed, etc. The documentation should be a model for best practices and canonical, modern Rails usage.
 
+Try to make your examples fit the boxes in the design, wrap comments, long method calls, just shorten stuff, etc. as needed.
+
 The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in books, but we checked it with David.
+
+h1. Title Cases
+
+Use title case for @h2@ and @h3@ titles, and regular case for @h4@ and below:
+
+<pre>
+  h2. Performance Testing Rails Applications
+  h3. Performance Test Cases
+  h4. Understanding the output
+</pre>
 
 h1. Fonts
 
