@@ -75,7 +75,7 @@ To generate all the guides just cd into the @railties@ directory and execute
 <pre>
 <code>
   # generates the HTML of all guides
-  rake guides
+  rake generate_guides
 </code>
 </pre>
 
@@ -83,6 +83,6 @@ To process @my_guide.textile@ and nothing else use the @ONLY@ environment variab
 <pre>
 <code>
   # generates the HTML of "my_guide.textile"
-  rake guides ONLY=my_guide
+  rake generate_guides ONLY=my_guide
 </code>
 </pre>
