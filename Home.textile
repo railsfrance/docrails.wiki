@@ -118,3 +118,10 @@ If the line gets too long the comment may be placed in the next line.
 </pre>
 
 In general we avoid using any printing method like @puts@ or @p@ for that purpose.
+
+On the other hand, regular comments do not use an arrow:
+<pre>
+<code>
+  #   polymorphic_url(record)  # same as comment_url(record)
+</code>
+</pre>
