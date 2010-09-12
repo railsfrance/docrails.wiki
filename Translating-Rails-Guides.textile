@@ -10,5 +10,5 @@ If you want to launch a translation, you should:
 
 Translation efforts we know about:
 
-"Spanish":http://github.com/gramos/docrails/tree/master
-"Portuguese/Brazilian":http://github.com/akitaonrails/docrails/tree/master
+* "Spanish":http://github.com/gramos/docrails/tree/master
+* "Portuguese/Brazilian":http://github.com/akitaonrails/docrails/tree/master
