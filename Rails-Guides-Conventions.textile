@@ -8,7 +8,7 @@ Communicate to the reader the current way of doing things, both explicitly and i
 
 Try to make your examples fit the boxes in the page design--wrap comments and long method calls, shorten code, etc., as needed.
 
-The proper name of Rails components has spaces in between: "Active Record". Please write them like that. There's lack of unanimity in books, but we checked it with David.
+The proper spelling of Rails components is as separate words: "Active Record"--*not* camel-case. Please follow that convention. There's lack of unanimity in Rails books, but we verified this with David.
 
 h1. Titles
 
@@ -30,7 +30,7 @@ Use same typography as in regular text:
 
 h1. Fonts
 
-For the sake of coherence, in Rails Guides we follow the same typographic conventions as the API documentation:
+For the sake of coherence, Rails Guides follow the same typographic conventions as the API documentation:
 
 Fixed-width font for method names, literals like @nil@, @false@, @true@, @self@, symbols, and method parameters.
 
