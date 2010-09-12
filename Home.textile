@@ -46,6 +46,16 @@ Regular font as well for constants and for method names qualified by the class o
 Normally constants would be written using a fixed-width font, but regular font is already used all over the
 docs, so we just follow this convention.
 
+Fixed-width font for filenames as well:
+
+<pre>
+<code>
+  # This can also be set as a configuration option in <tt>config/environment.rb</tt>:
+  #
+  #   config.action_mailer.default_url_options = { :host => "example.com" }
+</code>
+</pre>
+
 h2. Description Lists
 
 In lists of options, parameters, etc. use a hyphen between the item and its description (reads better than a colon because normally options are symbols):
