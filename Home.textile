@@ -21,6 +21,8 @@ Communicate to the reader what's the current way of doing things. Both explicit 
 
 Explore and document edge cases. What happens if a module is anonymous? What if a collection is empty? What if an argument is nil?
 
+Remember that the Rails components are "Active Record", "Action Pack", etc., their name has a space in between.
+
 h2. Fonts
 
 Fixed-width font for method names when they are alone, literals like @nil@, @false@, @true@, @self@, and method parameters.
