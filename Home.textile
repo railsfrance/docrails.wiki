@@ -1,5 +1,9 @@
 h1. docrails Conventions
 
+h2. RDoc Version
+
+As of July 2008 the official documentation is generated with RDoc 2.1.
+
 h2. Wording
 
 Write simple, declarative sentences. Brevity is a plus: Get to the point.
