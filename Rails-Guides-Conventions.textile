@@ -4,7 +4,7 @@ Each guide should start with motivational text at the top, telling readers what 
 
 h1. Generic Remarks
 
-Communicate to the reader the current way of doing things, both explicitly and implicitly. Use the recommended idioms in edge (which is the version we are documenting), reorder sections to emphasize favored approaches if needed, etc. The documentation should be a model for best practices and canonical, modern Rails usage.
+Communicate to the reader the current way of doing things, both explicitly and implicitly. Use the recommended idioms in edge (which is the version we are documenting), reorder sections to emphasize favored approaches, etc. The documentation should be a model for best practices and canonical, modern Rails usage.
 
 Try to make your examples fit the boxes in the design, wrap comments, long method calls, just shorten stuff, etc. as needed.
 
