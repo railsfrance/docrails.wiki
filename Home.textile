@@ -138,3 +138,27 @@ On the other hand, regular comments do not use an arrow:
   #   polymorphic_url(record)  # same as comment_url(record)
 </code>
 </pre>
+
+h1. RDoc
+
+For help about RDoc there's "online documentation":http://rdoc.sourceforge.net/doc/, and Chapter 16 of the Pickaxe.
+
+h2. Gotchas
+
+Using "+" for fixed-width fonts only works with *words*, that is anything matching "^\A\w+\z":
+
+<pre>
+<code>
+  # Use +has_many+ in the base, and +belongs_to+ in the associated model.
+</code>
+</pre>
+
+But use TT elements for anything else, notably symbols, setters, inline snippets, etc: 
+
+<pre>
+<code>
+  # Raised when an error occured while doing a mass assignment to an attribute through the
+  # <tt>attributes=</tt> method. The exception has an +attribute+ property that is the name of the
+  # offending attribute.
+</code>
+</pre>
