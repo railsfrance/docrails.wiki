@@ -12,12 +12,18 @@ The proper name of Rails components has spaces in between: "Active Record". Plea
 
 h1. Title Cases
 
-Use title case for @h2@ and @h3@ titles, and regular case for @h4@ and below:
+Use title case for @h2@ and @h3@ titles:
 
 <pre>
   h2. Performance Testing Rails Applications
   h3. Performance Test Cases
+</pre>
+
+and regular case for @h4@ and below:
+
+<pre>
   h4. Understanding the output
+  h5. Wall time
 </pre>
 
 h1. Fonts
