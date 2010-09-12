@@ -14,7 +14,7 @@ In lists of options use a hyphen between an option and its description (reads be
 </code>
 </pre>
 
-The description starts in upper-case and ends with a full stop.
+The description starts in upper case and ends with a full stop, it's regular English.
 
 Explore and document edge cases. What happens if a module is anonymous? What if a collection is empty? What if an argument is nil?
 
