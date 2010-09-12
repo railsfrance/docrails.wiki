@@ -1,0 +1,14 @@
+We are happy to have people volunteer to translate the Rails Guides into their own language.
+
+If you want to launch a translation, you should:
+
+* fork this project
+* add folders for your own language (for example, /doc/guides/source/pt-BR and doc/guides/html/pt-BR for Brazilian Portuguese)
+* TODO: we need to fix up rake guides to take a LANGUAGE= parameter
+* Copy the source files from /doc/guides/source to your own language folder, and translate them
+* do NOT translate the HTML files, as they are automatically generated
+
+Translation efforts we know about:
+
+"Spanish":http://github.com/gramos/docrails/tree/master
+"Portuguese/Brazilian":http://github.com/akitaonrails/docrails/tree/master
