@@ -145,7 +145,7 @@ For help about RDoc there's "online documentation":http://rdoc.sourceforge.net/d
 
 h2. Gotchas
 
-Using a pair of @+@s for fixed-width fonts only works with *words*, that is anything matching:
+Using a pair of @+@ for fixed-width fonts only works with *words*, that is anything matching @\A\w+\z@:
 
 <pre>
 <code>
