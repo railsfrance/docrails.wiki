@@ -2,7 +2,7 @@ h1. Conventions
 
 Please check the following pages:
 
-* [[Rails API Documentation Guidelines|http://edgeguides.rubyonrails.org/api_documentation_guidelines.html]]
+* [[Rails API Documentation Guidelines|http://guides.rubyonrails.org/api_documentation_guidelines.html]]
 * [[Rails Guides Conventions]]
 
 h1. Other
