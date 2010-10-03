@@ -18,3 +18,4 @@ Translation efforts we know about:
 * "Japanese":http://github.com/kwatch/docrails/tree/master/railties/guides/source/ja-JP/
 * "Traditional Chinese":http://github.com/ihower/docrails
 * "Czech":http://github.com/josefrichter/docrails/tree/master/railties/guides/source/cz/
+* "Russian":http://github.com/semaperepelitsa/docrails/tree/master/railties/guides/source/ru/
