@@ -19,3 +19,4 @@ Translation efforts we know about:
 * "Traditional Chinese":http://github.com/ihower/docrails
 * "Czech":http://github.com/josefrichter/docrails/tree/master/railties/guides/source/cz/
 * "Russian":http://github.com/semaperepelitsa/docrails/tree/master/railties/guides/source/ru/
+* "Turkish":https://github.com/ujk/docrails/tree/master/railties/guides/source/tr-TR
