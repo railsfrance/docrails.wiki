@@ -19,4 +19,4 @@ Translation efforts we know about:
 * "Czech":https://github.com/rubyonrails-cz/docrails/tree/czech/railties/guides/source/cz/
 * "Russian":http://github.com/semaperepelitsa/docrails/tree/master/railties/guides/source/ru/
 * "Turkish":https://github.com/ujk/docrails/tree/master/railties/guides/source/tr-TR
-* "Korean":https://github.com/neocoin/docrails/tree/master/railties/guides/source/ko-KR (You can check and feedback from "this":http://rails.neocoin.net/about_korean_translation.html page and "korean ruby user group":http://groups.google.com/group/rubykr )
+* "Korean":https://github.com/rubykr/docrails/tree/master/railties/guides/source/ko-KR , "Korean version continuous integration site":http://rubykr.github.com/rails_guides (You can check and feedback from "this":http://rails.neocoin.net/about_korean_translation.html page and "korean ruby user group":http://groups.google.com/group/rubykr )
