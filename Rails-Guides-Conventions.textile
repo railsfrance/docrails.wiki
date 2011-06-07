@@ -50,7 +50,7 @@ When "true" and "false" are English words rather than Ruby keywords use regular 
 Fixed-width font as well for constants, in particular for class and module names.
 
 <pre>
-  A migration is a subclass of +ActiveRecord::Migration+ that implements two class
+  A migration is a subclass of +ActiveRecord::Migration+ that implements class
   methods: +up+ (perform the required transformations) and +down+ (revert them).
 </pre>
 <pre>
@@ -77,12 +77,12 @@ To generate all the guides just cd into the @railties@ directory and execute
 
 <pre>
   # generates the HTML of all guides
-  rake generate_guides
+  bundle exec rake generate_guides
 </pre>
 
 To process @my_guide.textile@ and nothing else use the @ONLY@ environment variable:
 
 <pre>
   # generates the HTML of "my_guide.textile"
-  rake generate_guides ONLY=my_guide
+  bundle exec rake generate_guides ONLY=my_guide
 </pre>
