@@ -1,1 +1,0 @@
-The Rails API Documentation Conventions have been moved to "a guide":http://edgeguides.rubyonrails.org/api_documentation_guidelines.html.
