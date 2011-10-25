@@ -20,3 +20,26 @@
 
 - [dictionnaire](https://github.com/railsfrance/docrails/wiki/Dictionnaire)
 - [liste des chapitres](https://github.com/railsfrance/docrails/wiki/Chapitres)
+
+## Documentation au format HTML
+
+Afin de générer la documentation au format HTML les gems suivantes sont requises :
+
+```
+gem install erubis
+gem install i18n
+```
+
+Pour générer tous les guides :
+
+```
+cd railties
+bundle exec rake generate_guides
+```
+
+Pour générer un guide spécifique :
+
+```
+cd railties
+bundle exec rake generate_guides ONLY=mon_guide
+```
