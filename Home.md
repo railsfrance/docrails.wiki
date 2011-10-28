@@ -6,7 +6,12 @@
 
 ### Traductions terminées :
 
-- 
+- active_record_basics
+- active_record_querying
+- active_record_validations_callbacks
+- contribute
+- getting_started
+- migrations
 
 ### Traductions en cours :
 
