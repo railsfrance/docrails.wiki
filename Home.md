@@ -19,6 +19,8 @@
 
 ### Traductions manquantes :
 
+- action_controller_overview
+- action_mailer_basics
 - 
 
 ## Ressources
