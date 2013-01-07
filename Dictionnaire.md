@@ -1,6 +1,6 @@
 ## Dictionnaire des mots clés
 
-**Anglais** | **Français**
+**Anglais**          | **Français**
 -------------------- | --------------------:
 accessor             | accesseur
 caching              | mise en cache
