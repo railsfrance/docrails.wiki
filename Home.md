@@ -1,3 +1,8 @@
+## Ressources
+
+* [dictionnaire](https://github.com/railsfrance/docrails/wiki/Dictionnaire)
+* [liste des chapitres](https://github.com/railsfrance/docrails/wiki/Chapitres)
+
 ## État des traductions par chapitre
 
 ### Traductions terminées :
@@ -56,8 +61,3 @@ security.md                           |  974
 testing.md                            |  980
 upgrading_ruby_on_rails.md            |  267
 working_with_javascript_in_rails.md   |  394
-
-## Ressources
-
-* [dictionnaire](https://github.com/railsfrance/docrails/wiki/Dictionnaire)
-* [liste des chapitres](https://github.com/railsfrance/docrails/wiki/Chapitres)
