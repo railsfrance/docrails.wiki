@@ -2,11 +2,11 @@
 
 ### Traductions terminées :
 
-* <fichier> (<user>)
+* [fichier] ([user])
 
 ### Traductions en cours :
 
-* <fichier> (<user>)
+* [fichier] ([user])
 
 ### Traductions manquantes :
 
