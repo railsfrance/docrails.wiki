@@ -1,7 +1,6 @@
 ## Ressources
 
 * [dictionnaire](https://github.com/railsfrance/docrails/wiki/Dictionnaire)
-* [liste des chapitres](https://github.com/railsfrance/docrails/wiki/Chapitres)
 
 ## État des traductions par chapitre
 
