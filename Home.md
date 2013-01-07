@@ -1,79 +1,61 @@
-## Informations et règles de traduction
-
-- 
-
-## Etat des traductions par chapitre
+## État des traductions par chapitre
 
 ### Traductions terminées :
 
-- active_record_basics
-- active_record_querying
-- active_record_validations_callbacks
-- contribute
-- getting_started
-- migrations
+* <fichier> (<user>)
 
 ### Traductions en cours :
 
-- 
+* <fichier> (<user>)
 
 ### Traductions manquantes :
 
-- action_controller_overview
-- action_mailer_basics
-- action_view_overview
-- active_model_basics
-- active_resource_basics
-- active_support_core_extensions
-- ajax_on_rails
-- api_documentation_guidelines
-- asset_pipeline
-- association_basics
-- caching_with_rails
-- command_line
-- configuring
-- contributing_to_ruby_on_rails
-- debugging_rails_applications
-- engine
-- form_helpers
-- generators
-- i18n
-- initialization
-- layouts_and_rendering
-- nested_model_forms
-- performance_testing
-- plugins
-- rails_application_templates
-- rails_on_rack
-- routing
-- ruby_on_rails_guides_guidelines
-- security
-- testing
+* 2_2_release_notes.md
+* 2_3_release_notes.md
+* 3_0_release_notes.md
+* 3_1_release_notes.md
+* 3_2_release_notes.md
+* 4_0_release_notes.md
+* action_controller_overview.md
+* action_mailer_basics.md
+* action_view_overview.md
+* active_model_basics.md
+* active_record_basics.md
+* active_record_callbacks.md
+* active_record_querying.md
+* active_record_validations.md
+* active_support_core_extensions.md
+* active_support_instrumentation.md
+* api_documentation_guidelines.md
+* asset_pipeline.md
+* association_basics.md
+* caching_with_rails.md
+* command_line.md
+* configuring.md
+* contributing_to_ruby_on_rails.md
+* debugging_rails_applications.md
+* development_dependencies_install.md
+* engines.md
+* form_helpers.md
+* generators.md
+* getting_started.md
+* i18n.md
+* initialization.md
+* layouts_and_rendering.md
+* migrations.md
+* nested_model_forms.md
+* performance_testing.md
+* plugins.md
+* rails_application_templates.md
+* rails_on_rack.md
+* routing.md
+* ruby_on_rails_guides_guidelines.md
+* security.md
+* testing.md
+* upgrading_ruby_on_rails.md
+* working_with_javascript_in_rails.md
 
 ## Ressources
 
-- [dictionnaire](https://github.com/railsfrance/docrails/wiki/Dictionnaire)
-- [liste des chapitres](https://github.com/railsfrance/docrails/wiki/Chapitres)
-
-## Documentation au format HTML
-
-Afin de générer la documentation au format HTML les gems suivantes sont requises :
-
-```
-gem install erubis
-gem install i18n
-```
-
-Pour générer tous les guides :
-
-```
-cd railties
-bundle exec rake generate_guides
-```
-
-Pour générer un guide spécifique :
-
-```
-cd railties
-bundle exec rake generate_guides ONLY=mon_guide
-```
+* [dictionnaire](https://github.com/railsfrance/docrails/wiki/Dictionnaire)
+* [liste des chapitres](https://github.com/railsfrance/docrails/wiki/Chapitres)
