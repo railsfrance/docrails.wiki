@@ -26,7 +26,7 @@ active_record_basics.md               |  370       |
 active_record_callbacks.md            |  361       |
 active_record_querying.md             | 1660       |
 active_record_validations.md          | 1100       |
-active_support_core_extensions.md     | 3789       |
+active_support_core_extensions.md     | 3789       | simonc
 active_support_instrumentation.md     |  487       |
 api_documentation_guidelines.md       |  209       |
 asset_pipeline.md                     |  808       |
