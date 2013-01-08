@@ -11,7 +11,7 @@
 ### Traductions à faire / en cours :
 
 **Fichier**                           | **Lignes** | **Traducteur**
-------------------------------------- | ---------- | --------------:
+------------------------------------- | ----------:| --------------
 2_2_release_notes.md                  |  435       |
 2_3_release_notes.md                  |  621       |
 3_0_release_notes.md                  |  614       |
