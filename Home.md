@@ -24,7 +24,7 @@ action_view_overview.md               | 1565       |
 active_model_basics.md                |  200       |
 active_record_basics.md               |  370       |
 active_record_callbacks.md            |  361       |
-active_record_querying.md             | 1660       |
+active_record_querying.md             | 1660       | jhchabran
 active_record_validations.md          | 1100       |
 active_support_core_extensions.md     | 3789       | simonc
 active_support_instrumentation.md     |  487       |
