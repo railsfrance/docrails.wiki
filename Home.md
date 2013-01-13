@@ -18,7 +18,7 @@
 3_1_release_notes.md                  |  556       |
 3_2_release_notes.md                  |  565       |
 4_0_release_notes.md                  |  221       |
-action_controller_overview.md         |  870       |
+action_controller_overview.md         |  870       | [hettomei](http://github.com/Hettomei)
 action_mailer_basics.md               |  577       |
 action_view_overview.md               | 1565       |
 active_model_basics.md                |  200       |
