@@ -12,3 +12,4 @@ string               | chaine de caractères
 
 * cache
 * template
+* streaming
