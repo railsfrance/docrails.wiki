@@ -11,5 +11,6 @@ string               | chaine de caractères
 ## Termes à garder en Anglais
 
 * cache
-* template
+* placeholder
 * streaming
+* template
