@@ -23,7 +23,7 @@ action_mailer_basics.md               |  577       |
 action_view_overview.md               | 1565       |
 active_model_basics.md                |  200       |
 active_record_basics.md               |  370       |
-active_record_callbacks.md            |  361       |
+active_record_callbacks.md            |  361       | [pi3r](http://github.com/pi3r) 0/361
 active_record_querying.md             | 1660       | [jhchabran](http://github.com/jhchabran)
 active_record_validations.md          | 1100       |
 active_support_core_extensions.md     | 3789       | simonc
