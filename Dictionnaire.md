@@ -6,7 +6,8 @@ accessor             | accesseur
 caching              | mise en cache
 model                | modèle
 routing              | routage
-string               | chaine de caractères
+string               | chaîne de caractères
+record               | enregistrement
 
 ## Termes à garder en Anglais
 
@@ -14,3 +15,4 @@ string               | chaine de caractères
 * placeholder
 * streaming
 * template
+* callback
