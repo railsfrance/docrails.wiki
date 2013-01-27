@@ -8,6 +8,7 @@ model                | modèle
 routing              | routage
 string               | chaîne de caractères
 record               | enregistrement
+to cast              | transtyper
 
 ## Termes à garder en Anglais
 
