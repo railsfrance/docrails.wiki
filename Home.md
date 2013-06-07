@@ -29,7 +29,7 @@ active_record_validations.md          | 1100       |
 active_support_core_extensions.md     | 3789       | simonc
 active_support_instrumentation.md     |  487       |
 api_documentation_guidelines.md       |  209       |
-asset_pipeline.md                     |  808       |
+asset_pipeline.md                     |  808       | [Berlimioz](http://github.com/Berlimioz)
 association_basics.md                 | 2129       |
 caching_with_rails.md                 |  305       |
 command_line.md                       |  594       |
