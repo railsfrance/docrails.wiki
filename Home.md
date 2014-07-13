@@ -51,7 +51,7 @@ plugins.md                            |  435       |
 rails_application_templates.md        |  229       |
 rails_on_rack.md                      |  348       |
 routing.md                            | 1075       |
-ruby_on_rails_guides_guidelines.md    |  124       |
+ruby_on_rails_guides_guidelines.md    |  124       | [el-wilio](https://github.com/El-Wilio)
 security.md                           |  974       |
 testing.md                            |  980       |
 upgrading_ruby_on_rails.md            |  267       |
