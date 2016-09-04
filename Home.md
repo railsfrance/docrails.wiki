@@ -28,7 +28,7 @@ active_record_querying.md             | 1660       | [jhchabran](http://github.c
 active_record_validations.md          | 1100       |
 active_support_core_extensions.md     | 3789       | simonc
 active_support_instrumentation.md     |  487       |
-api_documentation_guidelines.md       |  209       |
+api_documentation_guidelines.md       |  209       | [emaestracci](http://github.com/emaestracci) 0/209
 asset_pipeline.md                     |  808       | [Berlimioz](http://github.com/Berlimioz)
 association_basics.md                 | 2129       |
 caching_with_rails.md                 |  305       |
